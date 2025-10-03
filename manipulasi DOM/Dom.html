@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas DOM</title>
+    <style>
+        .tebal {
+            font-weight: bold;
+        }
+
+        .updated::before {
+            content: "[UPDATED] ";
+        }
+    </style>
+</head>
+<body>
+
+    <h1 id="header-utama">Header Awal</h1>
+
+    <div id="produk-list">
+        <div class="produk-item">Produk A</div>
+        <div class="produk-item">Produk B</div>
+        <div class="produk-item">Produk C</div>
+    </div>
+
+    <p data-status="pending">Status ini masih pending</p>
+
+    <ul id="daftar-baru">
+        <li>Item 1</li>
+        <li>Item 2</li>
+        <li>Item 3</li>
+    </ul>
+
+    <script src="dom.js"></script>
+</body>
+</html>
